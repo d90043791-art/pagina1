@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Revista Digital Local</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <!-- Menú principal -->
+    <nav class="menu-principal">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#videos">Módulos</a></li>
+            <li><a href="#formulario">Formulario</a></li>
+            <li><a href="#evidencias">Envío de Evidencias</a></li>
+        </ul>
+    </nav>
+
+    <!-- Inicio -->
+    <div id="inicio" class="contenedor">
+        <h1>Bienvenido a la Revista Digital</h1>
+        <p>Aquí puedes leer la edición actual directamente:</p>
+        <iframe src="revista_digital.pdf" class="pdf-viewer"></iframe>
+    </div>
+
+    <hr>
+
+    <!-- Sección de Videos -->
+    <div id="videos" class="contenedor">
+        <h3>Vídeos Complementarios</h3>
+
+        <section id="Video1" class="video-box"> 
+            <h4>Módulo 1: Qué es y cómo funciona la inteligencia artificial?</h4>
+            <video controls width="400" height="225">
+                <source src="Modulo/Modulo1.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section id="Video2" class="video-box">
+            <h4>Módulo 2: ¿Cómo hacer preguntas efectivas a una IA? ¿Qué es un prompt?</h4>
+            <video controls width="400" height="225">
+                <source src="Modulo/Modulo2.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section id="Video3" class="video-box">
+            <h4>Módulo 3: ¿Qué es alucinación de IA?</h4>
+            <video controls width="400" height="225">
+                <source src="Modulo/Modulo3.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section id="Video4" class="video-box">
+            <h4>Módulo 4: ¿Cómo la bazofia IA amenaza a CuriosaMente?</h4>
+            <video controls width="400" height="225">
+                <source src="Modulo/Modulo4.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section id="Video5" class="video-box">
+            <h4>Módulo 5: ¿Cómo crear imágenes con inteligencia artificial en Canva?</h4>
+            <video controls width="400" height="225">
+                <source src="Modulo/Modulo5.mp4" type="video/mp4">
+            </video>
+        </section>
+    </div>
+
+    <hr>
+
+      <!-- Envío de evidencias -->
+    <div id="evidencias" class="contenedor">
+        <h3>Envío de Evidencias</h3>
+        <form action="php/upload.php" method="post" enctype="multipart/form-data">
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="grado">Grado:</label><br>
+            <select id="grado" name="grado" required>
+                <option value="9-1">9°1</option>
+                <option value="9-2">9°2</option>
+                <option value="9-3">9°3</option>
+                <option value="9-4">9°4</option>
+                <option value="9-5">9°5</option>
+                <option value="10-1">10°1</option>
+                <option value="10-2">10°2</option>
+                <option value="10-3">10°3</option>
+                <option value="10-4">10°4</option>
+                <option value="10-5">10°5</option>
+                <option value="11-1">11°1</option>
+                <option value="11-2">11°2</option>
+                <option value="11-3">11°3</option>
+                <option value="11-4">11°4</option>
+                <option value="11-5">11°5</option>
+            </select><br><br>
+
+            <label for="archivo">Adjuntar evidencias:</label><br>
+            <input type="file" id="archivo" name="archivo[]" multiple><br><br>
+
+            <button type="submit">Enviar Evidencias</button>
+        </form>
+    </div>
+
+
+    <!-- Formulario -->
+    <div id="formulario" class="contenedor">
+        <h3>Formulario de Contacto</h3>
+        <form action="php/formulario.php" method="post">
+            <label for="nombre">Nombre Completo:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="grado">Grado:</label><br>
+            <select id="grado" name="grado" required>
+                <!-- Noveno -->
+                <option value="9-1">9°1</option>
+                <option value="9-2">9°2</option>
+                <option value="9-3">9°3</option>
+                <option value="9-4">9°4</option>
+                <option value="9-5">9°5</option>
+
+                <!-- Décimo -->
+                <option value="10-1">10°1</option>
+                <option value="10-2">10°2</option>
+                <option value="10-3">10°3</option>
+                <option value="10-4">10°4</option>
+                <option value="10-5">10°5</option>
+
+                <!-- Undécimo -->
+                <option value="11-1">11°1</option>
+                <option value="11-2">11°2</option>
+                <option value="11-3">11°3</option>
+                <option value="11-4">11°4</option>
+                <option value="11-5">11°5</option>
+            </select><br><br>
+
+            
+
+            <label for="tipo">Tipo de mensaje:</label><br>
+            <select id="tipo" name="tipo" required>
+                <option value="">Seleccione...</option>
+                <option value="consulta">Consulta</option>
+                <option value="sugerencia">Sugerencia</option>
+                <option value="comentario">Comentario</option>
+            </select><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+   
+   <script>
+      if ('serviceWorker' in navigator) {
+         navigator.serviceWorker.register('./sw.js')
+          .then(reg => console.log('Service Worker registrado'))
+          .catch(err => console.error('Error al registrar SW:', err));
+        }
+    </script>
+   
+  
+
+</body>
+</html>

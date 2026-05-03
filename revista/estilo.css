@@ -1,0 +1,178 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Menú principal */
+.menu-principal {
+    background: #007bff;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu-principal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu-principal li {
+    margin: 0 15px;
+}
+
+.menu-principal a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-principal a:hover,
+.menu-principal a:focus {
+    text-decoration: underline;
+    outline: none;
+}
+
+/* Contenedor general */
+.contenedor {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.pdf-viewer {
+    width: 100%;
+    height: 600px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+hr {
+    margin: 40px 0;
+    border: none;
+    border-top: 2px dashed #007bff;
+}
+
+h3 {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* Caja de videos */
+.video-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 600px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.video-box h4 {
+    margin-bottom: 10px;
+    color: #007bff;
+    font-size: 18px;
+}
+
+video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Formulario */
+form {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+label {
+    font-weight: bold;
+    color: #007bff;
+}
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Estilo al recibir foco */
+input:focus, select:focus, textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.6);
+    outline: none;
+}
+
+/* Botón */
+button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Botón al recibir foco */
+button:focus {
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.8);
+    outline: none;
+}
+
+/* 📱 Responsivo para móviles */
+@media (max-width: 768px) {
+    .contenedor {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .pdf-viewer {
+        height: 400px;
+    }
+
+    .menu-principal ul {
+        flex-direction: column;
+    }
+
+    .menu-principal li {
+        margin: 10px 0;
+    }
+
+    h1, h3, h4 {
+        font-size: 1.2em;
+    }
+}
